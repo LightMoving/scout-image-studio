@@ -2,7 +2,7 @@
 
 # Scout Image Studio
 ![Version](https://img.shields.io/badge/version-2.2.24-blue)
-![WordPress](https://img.shields.io/badge/WordPress-7.0.2%2B-blue)
+![WordPress](https://img.shields.io/badge/WordPress-7.2%2B-blue)
 ![License](https://img.shields.io/badge/license-GPL%20v2-green)
 
 <!-- publisher:release:start -->
