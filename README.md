@@ -86,7 +86,7 @@ The PHP, CSS, and JavaScript distributed with Scout Image Studio are human-reada
 
 ## Requirements
 
-- WordPress 7.1 or newer
+- WordPress 7.2 or newer
 - PHP 7.4 or newer
 - Permission to modify files in the WordPress uploads directory
 - An OpenAI or Google Gemini API key only when AI naming is used
